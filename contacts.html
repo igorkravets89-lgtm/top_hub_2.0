@@ -63,8 +63,14 @@
         <div class="max-w-7xl mx-auto px-4 border-t border-gray-800 pt-8 text-center text-xs text-gray-500"><p>&copy; 2025 Steklo Interior.</p></div>
     </footer>
 
+    <!-- Error Handler - Provides comprehensive error handling for images, forms, and scripts -->
+    <script src="js/error-handler.js"></script>
+
+    <!-- Initialize Chatbase with error handling -->
     <script>
-    (function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="X-BZT7SVD9BZ6U9MYioBG";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
+    if (window.StekloErrorHandler && window.StekloErrorHandler.initChatbase) {
+        window.StekloErrorHandler.initChatbase();
+    }
     </script>
 </body>
 </html>

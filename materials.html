@@ -226,5 +226,14 @@
         </div>
     </footer>
 
+    <!-- Error Handler - Provides comprehensive error handling for images, forms, and scripts -->
+    <script src="js/error-handler.js"></script>
+
+    <!-- Initialize Chatbase with error handling -->
+    <script>
+    if (window.StekloErrorHandler && window.StekloErrorHandler.initChatbase) {
+        window.StekloErrorHandler.initChatbase();
+    }
+    </script>
 </body>
 </html>
