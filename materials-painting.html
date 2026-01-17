@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Технологии покрытия: Порошковая покраска, Сублимация, PVD | Steklo Interior</title>
+    <meta name="description" content="Энциклопедия покрытий профиля: технология порошковой полимеризации, вакуумная сублимация Decoral и ионно-плазменное напыление нитрида титана.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style type="text/tailwindcss">
+        body { font-family: 'Inter', sans-serif; }
+        
+        /* Золотой градиент для текста PVD */
+        .gold-text { 
+            background: linear-gradient(135deg, #b88746, #d4af37, #b88746); 
+            -webkit-background-clip: text; 
+            -webkit-text-fill-color: transparent; 
+            font-weight: 800;
+        }
+
+        .chapter-title { @apply text-3xl md:text-4xl font-bold text-slate-900 mb-6 tracking-tight; }
+        .tech-card { @apply bg-white p-6 rounded-2xl border border-gray-100 shadow-sm hover:shadow-lg transition duration-300; }
+        
+        /* Стеклянный эффект для карточки в Hero */
+        .glass-card { background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.2); box-shadow: 0 10px 30px rgba(0,0,0,0.2); color: white; }
+    </style>
+</head>
+<body class="bg-white text-slate-900 font-sans antialiased flex flex-col min-h-screen">
+
+    <header class="fixed w-full z-50 bg-white/95 backdrop-blur-sm border-b border-gray-100 shadow-sm transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex-shrink-0 flex items-center cursor-pointer group">
+                    <span class="font-bold text-2xl tracking-tighter text-slate-900 group-hover:text-blue-600 transition">STEKLO<span class="text-blue-600 group-hover:text-slate-900 transition">INTERIOR</span></span>
+                </a>
+
+                <nav class="hidden md:flex space-x-8">
+                    <div class="relative group">
+                        <button class="text-gray-600 hover:text-blue-600 font-medium inline-flex items-center h-20 border-b-2 border-transparent hover:border-blue-600 transition">
+                            Продукция <i class="fa-solid fa-chevron-down text-[10px] ml-1.5 opacity-50"></i>
+                        </button>
+                        <div class="absolute left-0 top-20 w-[700px] bg-white border border-gray-100 shadow-xl rounded-b-lg hidden group-hover:grid grid-cols-3 p-6 gap-6 z-50">
+                            <div>
+                                <h4 class="font-bold text-gray-900 mb-2 uppercase text-xs tracking-wider border-b pb-2">Перегородки</h4>
+                                <ul class="space-y-2 text-sm text-gray-600">
+                                    <li><a href="partitions.html" class="hover:text-blue-600 block py-1">Офисные (Twin/Single)</a></li>
+                                    <li><a href="partitions.html" class="hover:text-blue-600 block py-1">Лофт системы</a></li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900 mb-2 uppercase text-xs tracking-wider border-b pb-2">Двери</h4>
+                                <ul class="space-y-2 text-sm text-gray-600">
+                                    <li><a href="doors.html" class="hover:text-blue-600 block py-1">Скрытые (Slim/Stels)</a></li>
+                                    <li><a href="doors.html" class="hover:text-blue-600 block py-1">Маятниковые</a></li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900 mb-2 uppercase text-xs tracking-wider border-b pb-2">Интерьер</h4>
+                                <ul class="space-y-2 text-sm text-gray-600">
+                                    <li><a href="ceilings.html" class="hover:text-blue-600 block py-1">Потолки (Грильято)</a></li>
+                                    <li><a href="mirrors.html" class="hover:text-blue-600 block py-1">Зеркала и Панно</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="materials.html" class="text-blue-600 font-medium inline-flex items-center h-20 border-b-2 border-blue-600 transition">Материалы</a>
+                    <a href="services.html" class="text-gray-600 hover:text-blue-600 font-medium inline-flex items-center h-20 border-b-2 border-transparent hover:border-blue-600 transition">Услуги</a>
+                    <a href="portfolio.html" class="text-gray-600 hover:text-blue-600 font-medium inline-flex items-center h-20 border-b-2 border-transparent hover:border-blue-600 transition">Портфолио</a>
+                    <a href="contacts.html" class="text-gray-600 hover:text-blue-600 font-medium inline-flex items-center h-20 border-b-2 border-transparent hover:border-blue-600 transition">Контакты</a>
+                </nav>
+
+                <div class="hidden md:flex items-center">
+                    <a href="contacts.html" class="bg-slate-900 hover:bg-slate-800 text-white px-5 py-2.5 rounded-md font-medium text-sm transition shadow-lg transform hover:-translate-y-0.5">
+                        Рассчитать проект
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="relative pt-32 pb-24 border-b border-gray-200 overflow-hidden bg-slate-900">
+        <div class="absolute inset-0 z-0">
+            <img src="img/materials/hero-painting.jpg" onerror="this.src='https://placehold.co/1920x1080/334155/fff?text=Hero+Image'" class="w-full h-full object-cover">
+            
+            <div class="absolute inset-0 bg-slate-900/60"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-slate-900 via-slate-900/40 to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 max-w-6xl mx-auto px-4 text-white">
+            <div class="flex flex-col md:flex-row items-center gap-16">
+                <div class="md:w-2/3">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-600/20 border border-blue-400/30 mb-6 backdrop-blur-md">
+                        <i class="fa-solid fa-book-open text-blue-300 text-xs"></i>
+                        <span class="text-[10px] md:text-xs font-bold uppercase tracking-widest text-blue-100">База знаний</span>
+                    </div>
+                    
+                    <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight text-white">Виды покрытий профиля</h1>
+                    <p class="text-xl text-gray-200 font-light leading-relaxed mb-8">
+                        Эстетика перегородки — это не только форма, но и поверхность. Мы подготовили подробный разбор технологий: от промышленного стандарта RAL до ювелирного PVD.
+                    </p>
+                    <div class="flex flex-wrap gap-3">
+                        <a href="#powder" class="px-5 py-3 bg-white text-slate-900 hover:bg-gray-100 rounded-lg text-sm font-bold transition shadow-lg">Порошковая (RAL)</a>
+                        <a href="#decor" class="px-5 py-3 bg-white/10 hover:bg-white/20 border border-white/20 text-white rounded-lg text-sm font-bold transition backdrop-blur-sm">Сублимация</a>
+                        <a href="#premium" class="px-5 py-3 bg-gradient-to-r from-yellow-500/20 to-yellow-600/20 border border-yellow-500/50 text-yellow-300 hover:text-white rounded-lg text-sm font-bold transition backdrop-blur-sm">PVD (Золото)</a>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/3 glass-card p-8 rounded-2xl">
+                    <h4 class="font-bold text-lg mb-4 flex items-center text-white">
+                        <i class="fa-solid fa-shield-halved text-blue-400 mr-3 text-xl"></i> Важно знать
+                    </h4>
+                    <p class="text-sm text-gray-100 mb-4 leading-relaxed font-medium">
+                        Срок службы перегородки на 90% зависит от качества покрытия. Обычная жидкая краска скалывается через 2-3 года. Полимерное покрытие Steklo Interior служит <b>более 25 лет</b>.
+                    </p>
+                    <div class="text-xs text-gray-400 font-mono border-t border-white/20 pt-3">
+                        ГОСТ 9.410-88 / ISO 9001
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="powder" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 mb-20 items-start">
+                <div>
+                    <span class="text-blue-600 font-bold text-xs tracking-wider uppercase mb-2 block">Метод полимеризации</span>
+                    <h2 class="chapter-title">1. Порошковая покраска</h2>
+                    <p class="text-gray-600 text-base leading-relaxed mb-8">
+                        Это индустриальный стандарт защиты алюминия. Мы не используем жидкие эмали с растворителями. Процесс основан на физическом явлении электростатики и химической реакции полимеризации.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex gap-6 p-6 bg-slate-50 rounded-xl border border-slate-100 hover:border-blue-200 transition duration-300">
+                            <div class="shrink-0">
+                                <span class="flex items-center justify-center w-12 h-12 rounded-lg bg-white border border-gray-200 text-blue-600 font-bold text-xl shadow-sm">1</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 text-lg mb-2">Химическая подготовка</h4>
+                                <p class="text-sm text-gray-600 leading-relaxed">
+                                    Самый важный этап. Профиль проходит травление щелочью для удаления оксидной пленки. Затем наносится конверсионный слой — он работает как "двусторонний скотч" между металлом и краской.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex gap-6 p-6 bg-slate-50 rounded-xl border border-slate-100 hover:border-blue-200 transition duration-300">
+                            <div class="shrink-0">
+                                <span class="flex items-center justify-center w-12 h-12 rounded-lg bg-white border border-gray-200 text-blue-600 font-bold text-xl shadow-sm">2</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 text-lg mb-2">Электростатическое напыление</h4>
+                                <p class="text-sm text-gray-600 leading-relaxed">
+                                    В камере частицы порошка получают заряд (+) и примагничиваются к заземленному профилю (-). "Магнитный эффект" заставляет краску огибать профиль и покрывать даже невидимые пазы.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-6 p-6 bg-slate-50 rounded-xl border border-slate-100 hover:border-orange-200 transition duration-300">
+                            <div class="shrink-0">
+                                <span class="flex items-center justify-center w-12 h-12 rounded-lg bg-white border border-gray-200 text-orange-600 font-bold text-xl shadow-sm">3</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 text-lg mb-2">Полимеризация (200°C)</h4>
+                                <p class="text-sm text-gray-600 leading-relaxed">
+                                    В печи порошок плавится, растекается в идеальную гладь и химически отвердевает. Толщина "брони" 60-80 микрон — это в 3 раза толще слоя краски на автомобиле.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative h-[750px] w-full rounded-2xl overflow-hidden shadow-xl border border-gray-100 group sticky top-24">
+                    <img src="img/materials/painting-tech.jpg" class="w-full h-full object-cover transition duration-1000 group-hover:scale-105" alt="Цех покраски">
+                </div>
+            </div>
+
+            <div class="bg-slate-50 rounded-3xl p-8 border border-gray-200">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                    <div>
+                        <h3 class="font-bold text-xl mb-6">Типы поверхности</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                            
+                            <div class="bg-white p-4 rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition">
+                                <div class="h-24 w-full rounded-lg overflow-hidden mb-4 border border-gray-100">
+                                    <img src="img/materials/texture-moire.jpg" class="w-full h-full object-cover hover:scale-110 transition duration-500">
+                                </div>
+                                <h4 class="font-bold text-sm mb-1">Муар (Moiré)</h4>
+                                <p class="text-[11px] text-gray-500 leading-tight">Бархатистая структура. Скрывает царапины, не оставляет "пальчиков".</p>
+                            </div>
+
+                            <div class="bg-white p-4 rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition">
+                                <div class="h-24 w-full rounded-lg overflow-hidden mb-4 border border-gray-100">
+                                    <img src="img/materials/texture-matte.jpg" class="w-full h-full object-cover hover:scale-110 transition duration-500">
+                                </div>
+                                <h4 class="font-bold text-sm mb-1">Гладкий Мат</h4>
+                                <p class="text-[11px] text-gray-500 leading-tight">Ровная поверхность. Строгий вид, но видны отпечатки.</p>
+                            </div>
+
+                            <div class="bg-white p-4 rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition opacity-70 grayscale">
+                                <div class="h-24 w-full rounded-lg overflow-hidden mb-4 border border-gray-100">
+                                    <img src="img/materials/texture-gloss.jpg" class="w-full h-full object-cover hover:scale-110 transition duration-500">
+                                </div>
+                                <h4 class="font-bold text-sm mb-1">Глянец</h4>
+                                <p class="text-[11px] text-gray-500 leading-tight">Бликует на солнце. Не рекомендуется для офисов.</p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="lg:pl-8 lg:border-l border-gray-200">
+                        <h3 class="font-bold text-xl mb-6">Складская программа</h3>
+                        <div class="space-y-4 mb-8">
+                            <div class="flex items-center gap-4 bg-white p-4 rounded-xl border border-gray-100 shadow-sm">
+                                <div class="w-14 h-14 rounded-lg bg-[#a5a5a5] border border-gray-300 shadow-inner"></div>
+                                <div>
+                                    <div class="font-bold text-lg text-slate-900">RAL 9006</div>
+                                    <div class="text-xs text-gray-500 font-bold uppercase tracking-wider">Серый алюминий</div>
+                                    <div class="text-xs text-gray-400 mt-1">Фактура: Муар</div>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 bg-white p-4 rounded-xl border border-gray-100 shadow-sm">
+                                <div class="w-14 h-14 rounded-lg bg-[#1a1a1a] border border-gray-300 shadow-inner"></div>
+                                <div>
+                                    <div class="font-bold text-lg text-slate-900">RAL 7021</div>
+                                    <div class="text-xs text-gray-500 font-bold uppercase tracking-wider">Черный графит</div>
+                                    <div class="text-xs text-gray-400 mt-1">Фактура: Муар</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="pt-6 border-t border-gray-200">
+                            <p class="text-xs text-gray-500 mb-3">Возможна покраска в любой цвет под заказ:</p>
+                            <a href="https://ral.ru/classic_colours" target="_blank" class="inline-flex items-center text-blue-600 hover:text-blue-800 text-sm font-bold border-b border-blue-200 hover:border-blue-600 transition pb-1">
+                                Таблица цветов RAL Classic <i class="fa-solid fa-arrow-up-right-from-square ml-2 text-xs"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+    <section id="decor" class="py-24 bg-white border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-4">
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+                
+                <div>
+                    <span class="text-orange-600 font-bold text-xs tracking-wider uppercase mb-2 block">Технология Decoral System</span>
+                    <h2 class="chapter-title">2. Вакуумная сублимация</h2>
+                    
+                    <div class="prose prose-slate text-gray-600 text-base leading-relaxed mb-8">
+                        <p class="mb-4">
+                            Сублимация — это физико-химический процесс перехода вещества из твердого состояния сразу в газообразное. В декорировании профиля это означает, что рисунок (дерево, камень) не клеится сверху пленкой, а <b>проникает внутрь</b> слоя порошковой краски на молекулярном уровне.
+                        </p>
+                        <p>
+                            Этот процесс также называют "термодиффузией". Пигмент внедряется на глубину 30-40 микрон, после чего поверхность «запечатывается». Такое покрытие невозможно отклеить, оно не боится влаги.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-orange-50 rounded-2xl p-8 border border-orange-100 mb-8 shadow-sm">
+                        <h4 class="font-bold text-orange-900 text-lg mb-6">Этапы производства:</h4>
+                        <div class="space-y-6">
+                            <div class="flex gap-4">
+                                 <span class="w-8 h-8 rounded-full bg-white text-orange-600 font-bold border border-orange-200 flex items-center justify-center shadow-sm shrink-0">1</span>
+                                 <div>
+                                     <div class="font-bold text-orange-800 text-sm mb-1 uppercase">Грунтование</div>
+                                     <p class="text-sm text-gray-600 leading-relaxed">Профиль окрашивается специальным полимерным грунтом (базовый цвет), который служит "губкой" для впитывания чернил.</p>
+                                 </div>
+                            </div>
+                            <div class="flex gap-4">
+                                 <span class="w-8 h-8 rounded-full bg-white text-orange-600 font-bold border border-orange-200 flex items-center justify-center shadow-sm shrink-0">2</span>
+                                 <div>
+                                     <div class="font-bold text-orange-800 text-sm mb-1 uppercase">Вакуумирование</div>
+                                     <p class="text-sm text-gray-600 leading-relaxed">Профиль заворачивается в пленку с текстурой. Из пакета откачивается воздух, создавая вакуум для идеального прилегания.</p>
+                                 </div>
+                            </div>
+                            <div class="flex gap-4">
+                                 <span class="w-8 h-8 rounded-full bg-white text-orange-600 font-bold border border-orange-200 flex items-center justify-center shadow-sm shrink-0">3</span>
+                                 <div>
+                                     <div class="font-bold text-orange-800 text-sm mb-1 uppercase">Термодиффузия</div>
+                                     <p class="text-sm text-gray-600 leading-relaxed">В печи при 200°C чернила испаряются из пленки и внедряются в структуру краски, становясь с ней единым целым.</p>
+                                 </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4 items-center p-4 bg-white rounded-xl border border-gray-200 shadow-sm w-full">
+                        <div class="w-12 h-12 rounded-full bg-orange-100 flex items-center justify-center text-orange-600 text-xl shrink-0">
+                            <i class="fa-solid fa-fire"></i>
+                        </div>
+                        <div class="text-sm text-gray-700">
+                            <b>Важное отличие от шпона:</b><br> Класс пожарной опасности <b>КМ0</b> (Негорючий материал).
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-8">
+                    <div class="group cursor-pointer">
+                        <div class="h-[350px] w-full rounded-2xl overflow-hidden shadow-lg border border-gray-100 mb-4 relative">
+                            <img src="img/materials/decor-wood.jpg" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" alt="Алюминий под дерево">
+                            <div class="absolute bottom-0 w-full bg-gradient-to-t from-black/80 to-transparent p-8 pt-24">
+                                <h3 class="text-2xl font-bold text-white mb-1">Коллекция Wood</h3>
+                                <p class="text-gray-200 text-sm">Полная тактильная имитация прожилок</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-2 flex-wrap">
+                            <span class="px-3 py-1 bg-slate-100 rounded text-xs text-slate-700 font-bold border border-slate-200">Дуб</span>
+                            <span class="px-3 py-1 bg-slate-100 rounded text-xs text-slate-700 font-bold border border-slate-200">Орех</span>
+                            <span class="px-3 py-1 bg-slate-100 rounded text-xs text-slate-700 font-bold border border-slate-200">Венге</span>
+                            <span class="px-3 py-1 bg-slate-100 rounded text-xs text-slate-700 font-bold border border-slate-200">Сосна</span>
+                        </div>
+                    </div>
+
+                    <div class="group cursor-pointer">
+                        <div class="h-[350px] w-full rounded-2xl overflow-hidden shadow-lg border border-gray-100 mb-4 relative">
+                            <img src="img/materials/decor-stone.jpg" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" alt="Алюминий под камень">
+                            <div class="absolute bottom-0 w-full bg-gradient-to-t from-black/80 to-transparent p-8 pt-24">
+                                <h3 class="text-2xl font-bold text-white mb-1">Коллекция Stone</h3>
+                                <p class="text-gray-200 text-sm">Холодная эстетика камня и бетона</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-2 flex-wrap">
+                            <span class="px-3 py-1 bg-slate-100 rounded text-xs text-slate-700 font-bold border border-slate-200">Мрамор</span>
+                            <span class="px-3 py-1 bg-slate-100 rounded text-xs text-slate-700 font-bold border border-slate-200">Бетон</span>
+                            <span class="px-3 py-1 bg-slate-100 rounded text-xs text-slate-700 font-bold border border-slate-200">Гранит</span>
+                            <span class="px-3 py-1 bg-slate-100 rounded text-xs text-slate-700 font-bold border border-slate-200">Кортен</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            
+        </div>
+    </section>
+    <section id="premium" class="py-20 bg-white border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4">
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 mb-20 items-start">
+                <div>
+                    <span class="text-yellow-600 font-bold text-xs tracking-wider uppercase mb-2 block">Space Technology</span>
+                    <h2 class="chapter-title">3. Нитрид Титана (PVD)</h2>
+                    <p class="text-gray-600 text-base leading-relaxed mb-8">
+                        <b>Physical Vapor Deposition (PVD)</b> — это вакуумное ионно-плазменное напыление. Это не краска, а модификация поверхности на атомарном уровне. Такое же покрытие используется в аэрокосмической отрасли и для упрочнения медицинских инструментов.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex gap-6 p-6 bg-slate-50 rounded-xl border border-slate-100 hover:border-yellow-200 transition duration-300">
+                            <div class="shrink-0">
+                                <span class="flex items-center justify-center w-12 h-12 rounded-lg bg-white border border-gray-200 text-yellow-600 font-bold text-xl shadow-sm"><i class="fa-solid fa-atom"></i></span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 text-lg mb-2">Атомарное сцепление</h4>
+                                <p class="text-sm text-gray-600 leading-relaxed">
+                                    В вакууме титан испаряется плазменной дугой. Ионы титана бомбардируют поверхность профиля, вступая в реакцию с азотом, образуя сверхпрочное соединение TiN.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex gap-6 p-6 bg-slate-50 rounded-xl border border-slate-100 hover:border-yellow-200 transition duration-300">
+                            <div class="shrink-0">
+                                <span class="flex items-center justify-center w-12 h-12 rounded-lg bg-white border border-gray-200 text-yellow-600 font-bold text-xl shadow-sm"><i class="fa-regular fa-gem"></i></span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 text-lg mb-2">Сверхтвердость 24 ГПа</h4>
+                                <p class="text-sm text-gray-600 leading-relaxed">
+                                    Покрытие в 10 раз тверже обычной краски и тверже закаленной стали. Профиль практически невозможно поцарапать ключами или монетами.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-6 p-6 bg-slate-50 rounded-xl border border-slate-100 hover:border-yellow-200 transition duration-300">
+                            <div class="shrink-0">
+                                <span class="flex items-center justify-center w-12 h-12 rounded-lg bg-white border border-gray-200 text-yellow-600 font-bold text-xl shadow-sm"><i class="fa-solid fa-infinity"></i></span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 text-lg mb-2">Химическая инертность</h4>
+                                <p class="text-sm text-gray-600 leading-relaxed">
+                                    Полная визуальная идентичность золоту или меди, но без окисления. Не темнеет, не патинируется и не требует полировки со временем, как натуральная латунь.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative h-[750px] w-full rounded-2xl overflow-hidden shadow-xl border border-gray-100 group sticky top-24">
+                    <img src="img/materials/premium-gold.jpg" class="w-full h-full object-cover transition duration-1000 group-hover:scale-105" alt="Профиль PVD">
+                    
+                    <div class="absolute bottom-6 right-6 bg-white/95 backdrop-blur px-5 py-3 rounded-lg shadow-lg border border-gray-100">
+                         <div class="text-[10px] text-gray-500 uppercase font-bold tracking-wider mb-1">Применение</div>
+                         <div class="text-base font-bold text-slate-900">Кабинеты CEO и VIP-зоны</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-slate-50 rounded-3xl p-8 border border-gray-200">
+                <h3 class="font-bold text-xl mb-8">Доступные покрытия PVD</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    
+                    <div class="flex items-center gap-4 bg-white p-4 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition group cursor-pointer">
+                         <img src="https://placehold.co/120x80/d4af37/fff?text=Photo+TiN" class="w-24 h-16 rounded-lg object-cover border border-gray-200 shadow-sm group-hover:scale-105 transition">
+                         <div>
+                             <div class="font-bold text-slate-900 text-lg">Золото</div>
+                             <div class="text-xs text-gray-500">Полированное / Сатин</div>
+                         </div>
+                    </div>
+
+                    <div class="flex items-center gap-4 bg-white p-4 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition group cursor-pointer">
+                         <img src="https://placehold.co/120x80/b87333/fff?text=Photo+Cu" class="w-24 h-16 rounded-lg object-cover border border-gray-200 shadow-sm group-hover:scale-105 transition">
+                         <div>
+                             <div class="font-bold text-slate-900 text-lg">Медь</div>
+                             <div class="text-xs text-gray-500">Розовое золото</div>
+                         </div>
+                    </div>
+
+                    <div class="flex items-center gap-4 bg-white p-4 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition group cursor-pointer">
+                         <img src="https://placehold.co/120x80/333333/fff?text=Photo+Blk" class="w-24 h-16 rounded-lg object-cover border border-gray-200 shadow-sm group-hover:scale-105 transition">
+                         <div>
+                             <div class="font-bold text-slate-900 text-lg">Черный Хром</div>
+                             <div class="text-xs text-gray-500">Black Pearl</div>
+                         </div>
+                    </div>
+
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-white pt-16 pb-8 border-t border-gray-800 mt-auto">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <span class="font-bold text-2xl tracking-tighter cursor-pointer">STEKLO<span class="text-blue-600">INTERIOR</span></span>
+                    <p class="text-gray-400 text-sm mt-4 leading-relaxed">
+                        Проектирование и монтаж светопрозрачных конструкций любой сложности. Офисные перегородки и двери под ключ.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-4">Меню</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="index.html" class="hover:text-white transition">Главная</a></li>
+                        <li><a href="materials.html" class="hover:text-white transition">Материалы</a></li>
+                        <li><a href="services.html" class="hover:text-white transition">Услуги</a></li>
+                        <li><a href="portfolio.html" class="hover:text-white transition">Портфолио</a></li>
+                        <li><a href="contacts.html" class="hover:text-white transition">Контакты</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-4">Продукция</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="partitions.html" class="hover:text-white transition">Офисные перегородки</a></li>
+                        <li><a href="doors.html" class="hover:text-white transition">Стеклянные двери</a></li>
+                        <li><a href="ceilings.html" class="hover:text-white transition">Потолочные системы</a></li>
+                        <li><a href="mirrors.html" class="hover:text-white transition">Зеркала и Панно</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-4">Контакты</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li class="flex items-start"><i class="fa-solid fa-phone mt-1 mr-3 text-blue-500"></i><span>+7 (999) 000-00-00</span></li>
+                        <li class="flex items-start"><i class="fa-solid fa-envelope mt-1 mr-3 text-blue-500"></i><span>info@steklo-interior.ru</span></li>
+                        <li class="flex items-start"><i class="fa-solid fa-location-dot mt-1 mr-3 text-blue-500"></i><span>Москва, ул. Строителей, д. 5, офис 204</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-xs text-gray-500">
+                &copy; 2025 Steklo Interior. Все права защищены.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
